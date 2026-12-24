@@ -90,7 +90,7 @@
 [![Email](https://img.shields.io/badge/Email-dhravyashetty285%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhravyashetty285@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Dhravya285-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhravya285)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dhravya-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhravya-shetty-407559325/)
-[![Resume](https://img.shields.io/badge/Resume-View_PDF-58A6FF?style=for-the-badge&logo=readdotcv&logoColor=white)](https://github.com/Dhravya285/Dhravya285/blob/main/Dhravya_Shetty_Resume (4).pdf)
+[![Resume](https://img.shields.io/badge/Resume-View_PDF-58A6FF?style=for-the-badge&logo=readdotcv&logoColor=white)](https://github.com/Dhravya285/Dhravya285/blob/main/Dhravya_Shetty_Resume(4).pdf)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Dhravya285&color=58A6FF&style=for-the-badge)
 
